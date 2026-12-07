@@ -1,0 +1,7 @@
+{
+  "package": "obs-streamproof-ndi-plugin-pro",
+  "target": "OBS Studio 31 Dual-PC NDI 6, NVENC AV1 & Virtual Audio Router",
+  "version": "v2.4.0",
+  "arch": "x86_64",
+  "salt": "cac7c4"
+}
